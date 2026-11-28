@@ -1,5 +1,5 @@
 schemaVersion: 1
 id: "A-STEPS"
-name: "A-智能步数管理［HyperOS］"
-summary: "自动增加步数"
+name: "拟步[HyperOS]"
+summary: "拟步 · 智能步数与步数管理"
 description: "README.md"
